@@ -15,7 +15,7 @@ Functional Programming is a way of life and there's nothing more fun than writin
 - 💬 Ask me about anything!!!!    
 - 📫 How to reach me: at my personal email
 
-<p><img alt="TypeScript, JavaScript, HTML, CSS, Solid, React, Angular, Next.js, Tailwind, Vite, webpack, Node.js, Bun, Deno, Rust, Haskell, Java, PHP, Swift, Vitest, Jest, GraphQL, Electron, PostgreSQL, SQLite, Redis, Docker, AWS, Cloudflare, Workers, GitHub Actions, npm, pnpm, Git, Linux, WebStorm, Figma" src="https://skillicons.dev/icons?i=ts,js,html,css,solidjs,react,angular,nextjs,tailwind,vite,webpack,nodejs,bun,deno,rust,haskell,java,php,swift,vitest,jest,graphql,electron,postgres,sqlite,redis,docker,aws,cloudflare,workers,githubactions,npm,pnpm,git,linux,webstorm,figma&perline=13" /></p>
+<p><img alt="conciv, TypeScript, JavaScript, HTML, CSS, Solid, React, Angular, Next.js, Tailwind, Vite, webpack, Node.js, Bun, Deno, Rust, Haskell, Java, PHP, Swift, Vitest, Jest, GraphQL, Electron, PostgreSQL, SQLite, Redis, Docker, AWS, Cloudflare, Workers, GitHub Actions, npm, pnpm, Git, Linux, WebStorm, Figma" src="skills.svg" /></p>
 
 ## 🐍 Watch the snake eat my contributions
 
