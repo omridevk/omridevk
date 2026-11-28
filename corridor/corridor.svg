@@ -71,7 +71,7 @@ fill-opacity: 0.5;
 <text class="frame digits s5" x="128" y="528" text-anchor="middle">3737</text>
 <text class="frame digits s6" x="128" y="528" text-anchor="middle">5325</text>
 <text class="frame digits s7" x="128" y="528" text-anchor="middle">7637</text>
-<text class="frame digits s8" x="128" y="528" text-anchor="middle">9217</text>
+<text class="frame digits s8" x="128" y="528" text-anchor="middle">9218</text>
 <text class="caption" x="330" y="546" text-anchor="middle">WEEK</text>
 <text class="frame digits w0" x="330" y="528" text-anchor="middle">01</text>
 <text class="frame digits w1" x="330" y="528" text-anchor="middle">02</text>
@@ -126,7 +126,7 @@ fill-opacity: 0.5;
 <text class="frame digits w50" x="330" y="528" text-anchor="middle">51</text>
 
 <text class="frame digits w52" x="330" y="528" text-anchor="middle">53</text>
-<text class="small" x="530" y="508" text-anchor="middle">9217 IN 2026</text>
+<text class="small" x="530" y="508" text-anchor="middle">9218 IN 2026</text>
 <text class="small" x="530" y="530" text-anchor="middle">BEST DAY 275</text>
 <text class="caption" x="530" y="546" text-anchor="middle">CONCIV.DEV</text>
 <svg x="664" y="486" width="64" height="64" overflow="hidden"><g class="face"><image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABgAGAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AIfFWqaTpWnWV3psMj64ZmQs6fKmBnjIyeCOh9a4e71bxbf3n259RnMo6DfwAOQMV0evXsWoWVpGhjWeC5eSSZUwWVsA9CRwRnPWub/0YxwA3cjSIxJOD36VySne1jSjRhZ2PSfDfim18XadayLZLb6na5ju2XB8z5Rhjx3Pb2rf8k1wnw/ewsUu1jyJrqVpNzcZUHAA/Emu5+0J6muStbndhqFtD50Oo3KQiRpmkMg48w7yPfJq5a6gJ7YLJKkZxh+x+o+tYsn/AB7W/wBD/M0kX8f0r0ORNEwk0Xr3Um/tJ5rSRo4wRs2nGMAcij/hIdU/6CF1/wB/T/jWYelNquRCcm3c/9k=" xlink:href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABgAGAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AIfFWqaTpWnWV3psMj64ZmQs6fKmBnjIyeCOh9a4e71bxbf3n259RnMo6DfwAOQMV0evXsWoWVpGhjWeC5eSSZUwWVsA9CRwRnPWub/0YxwA3cjSIxJOD36VySne1jSjRhZ2PSfDfim18XadayLZLb6na5ju2XB8z5Rhjx3Pb2rf8k1wnw/ewsUu1jyJrqVpNzcZUHAA/Emu5+0J6muStbndhqFtD50Oo3KQiRpmkMg48w7yPfJq5a6gJ7YLJKkZxh+x+o+tYsn/AB7W/wBD/M0kX8f0r0ORNEwk0Xr3Um/tJ5rSRo4wRs2nGMAcij/hIdU/6CF1/wB/T/jWYelNquRCcm3c/9k=" width="64" height="64" style="image-rendering:pixelated" preserveAspectRatio="xMidYMid slice"/></g><rect class="grin" width="64" height="64" fill="#ffd33d"/><rect class="hit" width="64" height="64" fill="#ff3b30"/></svg>
@@ -135,7 +135,7 @@ fill-opacity: 0.5;
 </g>
 <g class="finale"><rect width="840" height="558" fill="#00000f" opacity=".92"/>
 <text class="headline" x="420" y="209" text-anchor="middle">2026 CLEARED</text>
-<g class="tally"><text class="line" x="420" y="259" text-anchor="middle">9217 CONTRIBUTIONS BLASTED</text>
+<g class="tally"><text class="line" x="420" y="259" text-anchor="middle">9218 CONTRIBUTIONS BLASTED</text>
 <text class="line" x="420" y="291" text-anchor="middle">8/8 SKILL BOSSES DOWN · BEST DAY 275</text></g>
 <g class="next"><text class="accent" x="420" y="345" text-anchor="middle">NEXT LEVEL: 2027 · BUILDING CONCIV.DEV</text></g></g>
 <rect width="840" height="558" fill="url(#scanlines)"/>
