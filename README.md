@@ -1,8 +1,14 @@
 ### Hi there 👋
 
+<p align="center">
+  <a href="https://conciv.dev"><img alt="Building conciv" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=640&lines=Building+conciv+%E2%9C%A6;Your+coding+agent%2C+living+inside+your+running+app;Functional+programming+is+a+way+of+life" /></a>
+</p>
+
 I'm a fullstack frontend oriented programmer who is always up for a challenge, and passionate about new technologies.
 I love to share my knowledge and learn from others’ experience.
 Functional Programming is a way of life and there's nothing more fun than writing some functional code.
+
+<p><img alt="TypeScript, JavaScript, Solid, React, Angular, Vite, Node.js, Rust, Haskell, Docker, Git" src="https://skillicons.dev/icons?i=ts,js,solidjs,react,angular,vite,nodejs,rust,haskell,docker,git" /></p>
 
 - 🔭 I’m currently working on [conciv](https://github.com/conciv-dev/conciv) ([conciv.dev](https://conciv.dev)): your coding agent, living inside your running app.
 - 📦 Also made [ng-keyboard-shortcuts](https://github.com/omridevk/ng-keyboard-shortcuts), an Angular library for declarative keyboard shortcuts.
