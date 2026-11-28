@@ -11,6 +11,13 @@ Functional Programming is a way of life and there's nothing more fun than writin
 - 💬 Ask me about anything!!!!    
 - 📫 How to reach me: at my personal email
 
+## 🏙️ My contributions in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" />
+</picture>
+
 ## 🐍 Watch the snake eat my contributions
 
 <picture>
