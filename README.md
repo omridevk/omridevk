@@ -9,3 +9,10 @@ Functional Programming is a way of life and there's nothing more fun than writin
 - 👯 I’m looking to collaborate on any front-end interesting and challenging projects. 
 - 💬 Ask me about anything!!!!    
 - 📫 How to reach me: at my personal email
+
+## 🐍 Watch the snake eat my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg" />
+  <img alt="contribution snake" src="dist/snake.svg" />
+</picture>
