@@ -8,7 +8,6 @@ I'm a fullstack frontend oriented programmer who is always up for a challenge, a
 I love to share my knowledge and learn from others’ experience.
 Functional Programming is a way of life and there's nothing more fun than writing some functional code.
 
-<p><img alt="TypeScript, JavaScript, HTML, CSS, Solid, React, Angular, Next.js, Tailwind, Sass, Vite, webpack, Node.js, Bun, Deno, Rust, Haskell, Java, PHP, Swift, Vitest, Jest, GraphQL, Electron, PostgreSQL, SQLite, Redis, Docker, AWS, Cloudflare, Workers, GitHub Actions, npm, pnpm, Git, Linux, WebStorm, Figma" src="https://skillicons.dev/icons?i=ts,js,html,css,solidjs,react,angular,nextjs,tailwind,sass,vite,webpack,nodejs,bun,deno,rust,haskell,java,php,swift,vitest,jest,graphql,electron,postgres,sqlite,redis,docker,aws,cloudflare,workers,githubactions,npm,pnpm,git,linux,webstorm,figma&perline=13" /></p>
 
 - 🔭 I’m currently working on [conciv](https://github.com/conciv-dev/conciv) ([conciv.dev](https://conciv.dev)): your coding agent, living inside your running app.
 - 📦 Also made [ng-keyboard-shortcuts](https://github.com/omridevk/ng-keyboard-shortcuts), an Angular library for declarative keyboard shortcuts.
@@ -16,6 +15,8 @@ Functional Programming is a way of life and there's nothing more fun than writin
 - 👯 I’m looking to collaborate on any front-end interesting and challenging projects. 
 - 💬 Ask me about anything!!!!    
 - 📫 How to reach me: at my personal email
+
+<p><img alt="TypeScript, JavaScript, HTML, CSS, Solid, React, Angular, Next.js, Tailwind, Sass, Vite, webpack, Node.js, Bun, Deno, Rust, Haskell, Java, PHP, Swift, Vitest, Jest, GraphQL, Electron, PostgreSQL, SQLite, Redis, Docker, AWS, Cloudflare, Workers, GitHub Actions, npm, pnpm, Git, Linux, WebStorm, Figma" src="https://skillicons.dev/icons?i=ts,js,html,css,solidjs,react,angular,nextjs,tailwind,sass,vite,webpack,nodejs,bun,deno,rust,haskell,java,php,swift,vitest,jest,graphql,electron,postgres,sqlite,redis,docker,aws,cloudflare,workers,githubactions,npm,pnpm,git,linux,webstorm,figma&perline=13" /></p>
 
 ## 🐍 Watch the snake eat my contributions
 
