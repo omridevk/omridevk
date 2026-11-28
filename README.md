@@ -11,20 +11,16 @@ Functional Programming is a way of life and there's nothing more fun than writin
 - 💬 Ask me about anything!!!!    
 - 📫 How to reach me: at my personal email
 
-## 📊 Metrics
+## 🐍 Watch the snake eat my contributions
 
-<img alt="GitHub metrics" src="github-metrics.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg" />
+  <img alt="contribution snake" src="dist/snake.svg" />
+</picture>
 
 ## 🏙️ My contributions in 3D
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
   <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" />
-</picture>
-
-## 🐍 Watch the snake eat my contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg" />
-  <img alt="contribution snake" src="dist/snake.svg" />
 </picture>
