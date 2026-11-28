@@ -8,7 +8,6 @@ I'm a fullstack frontend oriented programmer who is always up for a challenge, a
 I love to share my knowledge and learn from others’ experience.
 Functional Programming is a way of life and there's nothing more fun than writing some functional code.
 
-
 - 🔭 I’m currently working on [conciv](https://github.com/conciv-dev/conciv) ([conciv.dev](https://conciv.dev)): your coding agent, living inside your running app.
 - 📦 Also made [ng-keyboard-shortcuts](https://github.com/omridevk/ng-keyboard-shortcuts), an Angular library for declarative keyboard shortcuts.
 - 🌱 I’m currently learning more and more about FP (Haskell and Elm)
