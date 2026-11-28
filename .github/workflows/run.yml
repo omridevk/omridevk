@@ -1,0 +1,41 @@
+name: Generate Contribution Run
+
+on:
+  workflow_run:
+    workflows: ["Generate 3D Contributions"]
+    types: [completed]
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-run
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: master
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Generate the run
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: node corridor/generate.mjs
+      - name: Commit and push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add corridor/corridor.svg
+          if git commit -m "chore: regenerate contribution run"; then
+            git pull --rebase
+            git push
+          fi

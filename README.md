@@ -24,9 +24,6 @@ Functional Programming is a way of life and there's nothing more fun than writin
   <img alt="contribution snake" src="dist/snake.svg" />
 </picture>
 
-## 🏙️ My contributions in 3D
+## 🎮 My year, the game
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
-  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" />
-</picture>
+<img alt="My 3D contribution graph turns into a retro first-person run through a maze built from it, blasting a year of contributions" src="corridor/corridor.svg" />
