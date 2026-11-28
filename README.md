@@ -11,6 +11,10 @@ Functional Programming is a way of life and there's nothing more fun than writin
 - 💬 Ask me about anything!!!!    
 - 📫 How to reach me: at my personal email
 
+## 📊 Metrics
+
+<img alt="GitHub metrics" src="github-metrics.svg" />
+
 ## 🏙️ My contributions in 3D
 
 <picture>
